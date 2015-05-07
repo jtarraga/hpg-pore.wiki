@@ -21,7 +21,7 @@ HPG Pore script, jar and dynamic library are assumed to be in the same directory
 
 HPG Pore runs both a) on a local environment, i.e., a single computer with a local or distributed POSIX file system, and b) on a Hadoop environment, a cluster of computers that implements the map-reduce paradigm.
 
-Table tables below lists the available HPG Pore's commands with their corresponding environment.
+The table below lists the available HPG Pore's commands and the environment (local or Hadoop) where it can run.
 
 | HPG Pore command |  Local  | Hadoop |
 |------------------|---------|--------|
