@@ -21,6 +21,17 @@ HPG Pore script, jar and dynamic library are assumed to be in the same directory
 
 HPG Pore runs both a) on a local environment, i.e., a single computer with a local or distributed POSIX file system, and b) on a Hadoop environment, a cluster of computers that implements the map-reduce paradigm.
 
+| command    |  local  | Hadoop |
+|------------|---------|--------|
+| stats      |   yes   |  yes   |
+| events     |   yes   |  yes   |
+| squiggle   |   yes   |  yes   |
+| fasta      |   yes   |  yes   |
+| fastq      |   yes   |  yes   |
+| import     |   no    |  yes   |
+| export     |   no    |  yes   |
+| fast5names |   no    |  yes   |
+
 To see all available commands and parameters, type:
 
     ./hpp-pore.sh -h
