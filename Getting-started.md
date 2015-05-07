@@ -2,7 +2,7 @@ You can learn how to use some of the HPG Pore most important features in this 5-
 
 To run this worked example you also need:
 
-* A small FAST5 dataset from Chromosome 20: [test_paired_chr20.tar.gz](datasets/test_paired_chr20.tar.gz)
+* A small FAST5 dataset: [test_fast5.tar.gz](datasets/test_fast5.tar.gz)
 
 #### Preparing the environment
 
