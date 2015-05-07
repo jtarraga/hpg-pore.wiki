@@ -27,4 +27,4 @@ Finally, use Maven to build the HPG Pore application:
 
     mvn install
 
-If the compliation succeeds, it will create the jar _**xxx**_ and the dynamic library _**libhpgpore.so**_
+If the compliation succeeds, it will create the jar _**hpgpore.jar**_ and the dynamic library _**libhpgpore.so**_
