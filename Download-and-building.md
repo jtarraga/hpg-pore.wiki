@@ -19,9 +19,9 @@ For a HPG Pore's stable version, choose the git branch _master_, both for hpg-po
 
 To build the HPG Aligner application you need to install in your system:
 
-    * _**Java**_
-    * _**Maven**_
-    * _**gcc**_
+* _**Java**_
+* _**Maven**_
+* _**gcc**_
 
 
 Finally, use Maven to build the HPG Pore application:
