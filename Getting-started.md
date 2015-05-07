@@ -1,4 +1,4 @@
-You can learn how to use some of the HPG Pore most important features in this 5-minutes tutorial. It is assumed that you have HPG Pore installed, otherwise please visit the section [Downloads](Downloads-and-installation).
+You can learn how to use some of the HPG Pore most important features in this 5-minutes tutorial. It is assumed that you have HPG Pore installed, otherwise please visit the section [Download](Download-and-building).
 
 To run this worked example you also need:
 
