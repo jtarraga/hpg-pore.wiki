@@ -38,4 +38,4 @@ Finally, the script _**hpg-pore.sh**_ runs the HPG Pore. The parameter _**-h**_ 
 
     ./hpg-pore.sh -h
 
-Next, read the section [Getting started](Getting-started) to learn how to run HPG Pore, and the section [User's guide](Users-guide) to learn the complete list of HPG Pore's commands.
+Next, read the section [Getting started](Getting-started) to learn how to run HPG Pore, and the section [User's guide](User's-guide) to learn the complete list of HPG Pore's commands.
