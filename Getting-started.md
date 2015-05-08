@@ -1,6 +1,6 @@
 You can learn how to use some of the HPG Pore most important features in this 5-minutes tutorial. It is assumed that you have HPG Pore installed, otherwise please visit the section [Download and building](Download-and-building).
 
-To run this worked example you also need:
+To run this worked example you need:
 
 * A small FAST5 dataset (85MB, 70 fast5 files): [test_fast5.tar.gz](datasets/test_fast5.tar.gz)
 
