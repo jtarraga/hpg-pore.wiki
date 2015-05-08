@@ -10,6 +10,7 @@ Create a folder and download there [the compressed FAST5 dataset](datasets/test_
 
     mkdir tutorial
     cd tutorial
+    wget https://github.com/jtarraga/hpg-pore/wiki/datasets/test_fast5.tar.gz
     tar zxvf test_fast5.tar.gz
 
 HPG Pore script, jar and dynamic library are assumed to be in the same directory than data in this tutorial, so copy it into the folder. Now you should have these files:
