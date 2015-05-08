@@ -13,7 +13,7 @@ Once _**git**_ installed, you download the project by by invoking the following 
 
 
 ## Building
-For a HPG Pore's stable version, choose the git branch _master_, both for hpg-pore. The branch _develop_ contains the most recent HPG Pore version.
+For a HPG Pore's stable version, choose the git branch _master_, both for HPG Pore. The branch _develop_ contains the most recent HPG Pore version.
 
     git checkout master
 
@@ -23,9 +23,14 @@ To build the HPG Aligner application you need to install in your system:
 * Maven
 * gcc
 
+Finally, use the script _**build.sh**_ to build the HPG Pore application:
 
-Finally, use Maven to build the HPG Pore application:
+    ./build.sh
 
-    mvn install
+If the script _**build.sh**_ succeeds, it will create the following files in the current directory:
 
-If the compliation succeeds, it will create the jar _**hpgpore.jar**_ and the dynamic library _**libhpgpore.so**_
+* hpg-pore-0.1.0-jar-with-dependencies.jar
+* libhpgpore.so
+
+The script _**clean.sh**_ allows you to clean the HPG Pore application.
+
