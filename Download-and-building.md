@@ -23,7 +23,7 @@ To build the HPG Aligner application you need to install in your system:
 * Maven
 * gcc
 
-Finally, use the script _**build.sh**_ to build the HPG Pore application:
+Use the script _**build.sh**_ to build the HPG Pore application:
 
     ./build.sh
 
@@ -34,3 +34,6 @@ If the script _**build.sh**_ succeeds, it will create the following files in the
 
 The script _**clean.sh**_ allows you to clean the HPG Pore application.
 
+Finally, the script _**hpg-pore.sh**_ runs the HPG Pore. The parameter _**-h**_ shows the HPG Pore's help command. Read the section Getting start to learn how to use the HPG Pore, and the section User's guide to learn the complete list of HPG Pore's commands.
+
+    ./hpg-pore.sh -h
