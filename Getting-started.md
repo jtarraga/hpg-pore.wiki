@@ -6,7 +6,7 @@ To run this worked example you need:
 
 #### Preparing the environment
 
-Create a folder and download there the compressed FAST5 dataset and human chromosome, then uncompress this file:
+Create a folder and download there [the compressed FAST5 dataset](datasets/test_fast5.tar.gz), then uncompress this file:
 
     mkdir tutorial
     cd tutorial
