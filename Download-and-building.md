@@ -34,6 +34,8 @@ If the script _**build.sh**_ succeeds, it will create the following files in the
 
 The script _**clean.sh**_ allows you to clean the HPG Pore application.
 
-Finally, the script _**hpg-pore.sh**_ runs the HPG Pore. The parameter _**-h**_ shows the HPG Pore's help command. Read the section Getting start to learn how to use the HPG Pore, and the section User's guide to learn the complete list of HPG Pore's commands.
+Finally, the script _**hpg-pore.sh**_ runs the HPG Pore. The parameter _**-h**_ shows the HPG Pore's help command. 
 
     ./hpg-pore.sh -h
+
+Next, read the section [Getting started](Getting-started) to learn how to run HPG Pore, and the section [User's guide](Users-guide) to learn the complete list of HPG Pore's commands.
